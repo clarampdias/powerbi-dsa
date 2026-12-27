@@ -2,7 +2,7 @@
 
 Quem são os clientes, quanto gastam e quem responde às campanhas? Dashboard em 4 visões, construído no Power BI.
 
-📊 [**Baixar arquivo do Power BI (.pbix)**](./Lab03.pbix) | 🗃️ [Base de dados](./dados_marketing.csv)
+📊 [**Baixar arquivo do Power BI (.pbix)**](./Lab03.pbix)  🗃️ [Base de dados](./dados_marketing.csv)
 
 | 👥 Clientes | 💰 Salário anual médio | 🛒 Gasto total | 🎯 Compraram na campanha |
 | :---: | :---: | :---: | :---: |
