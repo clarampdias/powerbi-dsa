@@ -9,7 +9,7 @@ Dashboards desenvolvidos durante o curso **Microsoft Power BI para Business Inte
 | Lab | Tema | Status |
 | :---: | :--- | :---: |
 | [Lab 01](./lab-01-vendas-globais) | Dashboard Analítico de Vendas Globais | ✅ Concluído |
-| [Lab 02](./lab-02-lucro-kpis) | Dashboard de Vendas, Custo, Margem de Lucro e KPI | ✅ Concluído |
+| [Lab 02](./lab-02-lucro-kpi) | Dashboard de Vendas, Custo, Margem de Lucro e KPI | ✅ Concluído |
 
 ---
 
